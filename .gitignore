@@ -1,0 +1,25 @@
+# Large model weights & training artifacts
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+models/
+checkpoints/
+wandb/
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables
+.env
+
+# Large datasets & archives
+*.parquet
+*.zip
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
